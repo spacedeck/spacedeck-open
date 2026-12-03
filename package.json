@@ -44,7 +44,7 @@
     "underscore": "^1.13.1",
     "uuid": "^9.0.0",
     "validator": "13.9.0",
-    "ws": "8.13.0"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "gulp": "^4.0.2",
